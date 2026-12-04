@@ -5,7 +5,7 @@ Diagnostics:
   UnusedIncludes: Strict
   MissingIncludes: Strict
   ClangTidy:
-    FastCheckFilter: Loose
+    FastCheckFilter: None
 
 InlayHints:
   Enabled: Yes
