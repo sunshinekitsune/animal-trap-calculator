@@ -36,8 +36,9 @@ set(RAYLIB_VERSION 6.2)
 set(BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(
   raylib
-  URL "https://github.com/raysan5/raylib/archive/refs/tags/${RAYLIB_VERSION}.tar.gz"
-  DOWNLOAD_EXTRACT_TIMESTAMP TRUE
+  GIT_REPOSITORY https://github.com/raysan5/raylib.git
+  GIT_TAG "${RAYLIB_VERSION}"
+  GIT_SHALLOW TRUE
 )
 FetchContent_MakeAvailable(raylib)
 target_link_libraries(${PROJECT_NAME} PRIVATE raylib)
