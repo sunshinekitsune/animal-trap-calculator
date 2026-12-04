@@ -1,0 +1,14 @@
+build/
+out/
+cmake-build-*/
+
+.cache/
+
+*.exe
+*.out
+*.pdb
+*.ilk
+*.obj
+*.o
+
+CMakeUserPresets.json
